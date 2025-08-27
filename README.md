@@ -1,5 +1,6 @@
-## Hi there 👋
+## Hi, I'm Sunishka
 
+I'm a Dual Master's Student at Cornell Tech, New York City <br/>
 <!--
 **sunishkasil/sunishkasil** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
